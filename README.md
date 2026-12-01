@@ -1,13 +1,19 @@
-# Kids Activities — GitHub Pages
+# Kids Activities
 
-1. Extraia o ZIP. Envie todos os arquivos desta pasta para a raiz do repositório GitHub.
-2. Edite `config.js` e preencha os quatro links HTTPS do checkout (com e sem assinatura), e políticas.
-3. Em Settings > Pages, selecione Deploy from a branch, main, /(root).
-4. Teste as duas ofertas e as combinações com assinatura antes de anunciar.
+Cópia estática da página de vendas em inglês. O `index.html` e a pasta `assets` contêm a página, a galeria e o seletor de pacotes.
 
-## Observações
-- Reconstrução estática baseada na página pública e no print, não uma cópia do tema Shopify. O código-fonte do tema não estava disponível.
-- Imagens locais da conversa, convertidas para WebP. As últimas quatro capas de bônus ainda não existiam; aparecem como cartões tipográficos.
-- Avaliações: resumos das avaliações publicadas no site original, sem atribuir fotos geradas a compradores reais. Confirme autorização, autenticidade e aplicabilidade ao novo produto antes de publicar.
-- Preços da página original: US$29.99, US$44.99, US$9.99/mês. Confira garantia, faixa etária, 14 bônus e ofertas antes de publicar. Remova a faixa Black Friday e o texto Today Only se a promoção não estiver vigente.
-- Não há checkout, carrinho Shopify, entrega de arquivos, rastreamento Meta ou cobrança recorrente integrada. O botão encaminha para o link configurado.
+## Como publicar no GitHub Pages
+
+1. Extraia o ZIP e envie o conteúdo para a raiz do repositório. Inclua o arquivo `.nojekyll`.
+2. No repositório, acesse **Settings → Pages**.
+3. Em **Build and deployment**, escolha **Deploy from a branch**, selecione **main** e **/ (root)**, depois salve.
+
+Para testar no computador antes de publicar, execute `python -m http.server 8000` dentro da pasta extraída e abra <http://localhost:8000/>.
+
+## Checkout Hotmart
+
+No `index.html`, preencha `data-checkout-url=""` em cada uma das duas opções com o link oficial do checkout da Hotmart para aquele pacote. Se os dois pacotes usarem a mesma oferta, use o mesmo URL nas duas opções. Preserve os parâmetros de oferta do link. Em HTML, escreva `&amp;` quando o endereço contiver `&`.
+
+Sem um link configurado, a opção mostra **Checkout coming soon**. Com um link, **Buy Now** abre o checkout da oferta selecionada.
+
+Confirme na Hotmart os valores e o prazo de garantia apresentados na página antes de publicar.
