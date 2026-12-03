@@ -1,0 +1,177 @@
+.nk-card:focus-visible {
+  outline: 2px solid #285c9f;
+  outline-offset: 3px;
+}
+
+.nk .nk-btn[aria-disabled="true"] {
+  background: #5c7186;
+  box-shadow: none;
+  opacity: 1;
+  transform: none;
+  cursor: default;
+}
+
+.sales-footer {
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.sales-close {
+  padding: clamp(3.6rem, 6vw, 7.2rem) 1.6rem;
+  border-block: 1px solid #d9e8f6;
+  background: #eef6ff;
+  color: #12263f;
+}
+
+.sales-close-inner {
+  max-width: 85rem;
+  margin-inline: auto;
+}
+
+.sales-close h2 {
+  max-width: 22ch;
+  margin: 0 auto 1.2rem;
+  text-align: center;
+  color: #12263f;
+  font-size: clamp(2.6rem, 4.5vw, 4rem);
+  line-height: 1.18;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.sales-close-summary {
+  max-width: 55ch;
+  margin: 0 auto 2.8rem;
+  text-align: center;
+  font-size: 1.6rem;
+  line-height: 1.55;
+}
+
+.sales-close-plans {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.6rem;
+}
+
+.sales-close-plan {
+  display: grid;
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto auto;
+  align-items: start;
+  gap: 1.2rem;
+  padding: 1.8rem;
+  border: 1px solid #c9ddef;
+  border-radius: 1.4rem;
+  background: #fff;
+  box-shadow: 0 8px 20px #214e7512;
+}
+
+.sales-close-plan-featured {
+  border: 2px solid #5d9acf;
+}
+
+.sales-close-plan img {
+  grid-row: 2;
+  object-fit: cover;
+  border-radius: 0.8rem;
+}
+
+.sales-close-plan > div {
+  grid-row: 2;
+}
+
+.sales-close-plan h3,
+.sales-close-guarantee h3 {
+  margin: 0 0 0.4rem;
+  color: #12263f;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.sales-close-plan p,
+.sales-close-guarantee p {
+  margin: 0;
+  font-size: 1.45rem;
+  line-height: 1.45;
+}
+
+.sales-close-plan .sales-close-badge {
+  grid-row: 1;
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2rem;
+  background: #dbeeff;
+  color: #194d7c;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.sales-close-price,
+.sales-close-buy {
+  grid-column: 1 / -1;
+}
+
+.sales-close-price { grid-row: 3; }
+
+.sales-close-price s {
+  margin-right: 0.35rem;
+  color: #546377;
+}
+
+.sales-close-price strong {
+  color: #194d7c;
+  font-size: 2.65rem;
+}
+
+.sales-close-price span {
+  font-size: 1.2rem;
+}
+
+.sales-close-buy {
+  grid-row: 4;
+  display: grid;
+  place-items: center;
+  min-height: 5rem;
+  padding: 0.9rem;
+  border-radius: 0.7rem;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background: #21598d;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.sales-close-buy:hover {
+  background: #174570;
+}
+
+.sales-close-buy:focus-visible {
+  outline: 2px solid #12263f;
+  outline-offset: 3px;
+}
+
+.sales-close-payment,
+.sales-close-guarantee {
+  text-align: center;
+}
+
+.sales-close-payment {
+  margin: 1.5rem auto 0;
+  font-size: 1.4rem;
+}
+
+.sales-close-guarantee {
+  max-width: 58ch;
+  margin: 2.6rem auto 0;
+}
+
+@media (max-width: 680px) {
+  .sales-close-plans {
+    grid-template-columns: 1fr;
+  }
+}
